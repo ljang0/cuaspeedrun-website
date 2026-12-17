@@ -174,6 +174,15 @@
       "release_source": "https://github.com/QwenLM/Qwen3.8#news",
       "access_source": "https://huggingface.co/Qwen/Qwen3.5-9B",
       "notes": "Qwen/Qwen3.5-9B with thinking enabled; the legacy VL name describes this multimodal model, not a separate release. Official news announces availability March 2. February 27 is a pre-release repository upload date. Apache-2.0 weights."
+    },
+    "Skydive": {
+      "verified_on": "2026-12-17",
+      "aliases": [],
+      "model_type": "closed",
+      "release_date": "2026-12-14",
+      "release_source": "https://openai.com/index/meet-skydive/",
+      "access_source": "https://openai.com/index/meet-skydive/",
+      "notes": "OpenAI's computer-use mode in the ChatGPT app for macOS, announced December 14, 2026. OpenAI does not name the underlying model version. Evaluated at the Fastest model speed."
     }
   }
 }

@@ -63,9 +63,15 @@ def provider(model: str, providers: list[dict]) -> str:
 
 
 def logo_sprite(providers: list[dict], logos: Path) -> str:
-    """One hidden SVG sprite: vendored single-path logos, or a letter mark."""
-    symbols = []
+    """One hidden SVG sprite: vendored single-path logos, or a letter mark.
+
+    Several model-name prefixes can belong to one developer; its logo is emitted once.
+    """
+    symbols, emitted = [], set()
     for p in providers:
+        if p["slug"] in emitted:
+            continue
+        emitted.add(p["slug"])
         if p.get("logo"):
             svg = (logos / p["logo"]).read_text()
             paths = re.findall(r'<path d="([^"]+)"', svg)
