@@ -124,6 +124,12 @@
       "logo": "openai.svg"
     },
     {
+      "prefix": "Skydive",
+      "name": "OpenAI",
+      "slug": "openai",
+      "logo": "openai.svg"
+    },
+    {
       "prefix": "Claude",
       "name": "Anthropic",
       "slug": "anthropic",

@@ -3254,6 +3254,49 @@
           "tool_calls_per_task": 40.26,
           "turns_per_task": 56.02,
           "variant": ""
+        },
+        {
+          "average_output_tokens": null,
+          "average_time_per_task_sec": 29.67,
+          "cost_label": "Usage not logged",
+          "cost_range_max_usd": null,
+          "cost_range_min_usd": null,
+          "cost_source_url": "",
+          "cost_unit_prices": null,
+          "cost_usd": null,
+          "effort": "fastest",
+          "effort_rank": -1,
+          "entry_id": 188,
+          "entry_name": "Skydive · fastest · m-eff1a9a688864287 + m-e50f647e94654a0d",
+          "frontier": false,
+          "median_time_per_task_sec": 17.85,
+          "model": "Skydive",
+          "model_metadata": {
+            "verified_on": "2026-12-17",
+            "model_type": "closed",
+            "release_date": "2026-12-14",
+            "release_source": "https://openai.com/index/meet-skydive/",
+            "access_source": "https://openai.com/index/meet-skydive/",
+            "notes": "OpenAI's computer-use mode in the ChatGPT app for macOS, announced December 14, 2026. OpenAI does not name the underlying model version. Evaluated at the Fastest model speed.",
+            "model": "Skydive"
+          },
+          "model_type": "closed",
+          "performance": 0.836,
+          "provisional": false,
+          "qualification_known": false,
+          "qualifying": false,
+          "reference": false,
+          "release_date": "2026-12-14",
+          "row_type": "published_stitch",
+          "run_id": "m-eff1a9a688864287 + m-e50f647e94654a0d",
+          "series": "Skydive · ChatGPT for Mac",
+          "source_archive_url": "",
+          "source_archive_urls": [],
+          "steps_per_task": null,
+          "time_per_task_sec": 29.67,
+          "tool_calls_per_task": null,
+          "turns_per_task": null,
+          "variant": "ChatGPT for Mac"
         }
       ]
     },
@@ -4846,7 +4889,7 @@
       ]
     }
   },
-  "included_rows": 110,
-  "model_metadata_verified_on": "2026-11-03",
+  "included_rows": 111,
+  "model_metadata_verified_on": "2026-12-17",
   "inventory_utc": "2026-11-02T16:00:00+00:00"
 }
