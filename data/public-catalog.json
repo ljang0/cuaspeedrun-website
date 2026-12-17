@@ -3292,7 +3292,7 @@
           "series": "Skydive · ChatGPT for Mac",
           "source_archive_url": "",
           "source_archive_urls": [],
-          "steps_per_task": null,
+          "steps_per_task": 20.92,
           "time_per_task_sec": 24.7282,
           "tool_calls_per_task": null,
           "turns_per_task": null,
