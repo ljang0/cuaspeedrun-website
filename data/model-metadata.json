@@ -182,7 +182,7 @@
       "release_date": "2026-12-14",
       "release_source": "https://openai.com/index/meet-skydive/",
       "access_source": "https://openai.com/index/meet-skydive/",
-      "notes": "OpenAI's computer-use mode in the ChatGPT app for macOS, announced December 14, 2026. OpenAI does not name the underlying model version. Evaluated at the Fastest model speed."
+      "notes": "OpenAI's computer-use mode in the ChatGPT app for macOS, announced December 14, 2026. OpenAI does not name the underlying model version."
     }
   }
 }
