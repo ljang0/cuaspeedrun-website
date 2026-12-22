@@ -183,6 +183,24 @@
       "release_source": "https://openai.com/index/meet-skydive/",
       "access_source": "https://openai.com/index/meet-skydive/",
       "notes": "OpenAI's computer-use mode in the ChatGPT app for macOS, announced December 14, 2026. OpenAI does not name the underlying model version."
+    },
+    "Qwen4-35B-A3B": {
+      "verified_on": "2026-12-22",
+      "aliases": [],
+      "model_type": "open",
+      "release_date": "2026-12-04",
+      "release_source": "https://huggingface.co/blog/qwen4",
+      "access_source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "notes": "Alibaba's open-weight multimodal mixture-of-experts model with 35B parameters and about 3B active per token, announced December 4, 2026. Apache-2.0 weights."
+    },
+    "Meta Muse Glimmer 30B": {
+      "verified_on": "2026-12-22",
+      "aliases": ["Muse-Glimmer-30B"],
+      "model_type": "open",
+      "release_date": "2026-08-10",
+      "release_source": "https://huggingface.co/blog/muse-glimmer",
+      "access_source": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
+      "notes": "Meta's open-weight 30B dense multimodal model, announced August 10, 2026. Apache-2.0 weights."
     }
   }
 }

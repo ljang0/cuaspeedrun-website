@@ -170,6 +170,12 @@
       "name": "Yutori",
       "slug": "yutori",
       "logo": "yutori.svg"
+    },
+    {
+      "prefix": "Qwen",
+      "name": "Alibaba",
+      "slug": "alibaba",
+      "logo": "qwen.svg"
     }
   ]
 }
