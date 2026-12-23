@@ -3426,6 +3426,49 @@
           "tool_calls_per_task": null,
           "turns_per_task": null,
           "variant": "FlashCUA"
+        },
+        {
+          "average_output_tokens": null,
+          "average_time_per_task_sec": 18.22,
+          "cost_label": "Usage not logged",
+          "cost_range_max_usd": null,
+          "cost_range_min_usd": null,
+          "cost_source_url": "",
+          "cost_unit_prices": null,
+          "cost_usd": null,
+          "effort": "low",
+          "effort_rank": 1,
+          "entry_id": 192,
+          "entry_name": "DeepSeek-V4.1-Flash-1214 · low",
+          "frontier": false,
+          "median_time_per_task_sec": 7.83,
+          "model": "DeepSeek-V4.1-Flash-1214",
+          "model_metadata": {
+            "verified_on": "2026-12-23",
+            "model_type": "open",
+            "release_date": "2026-12-14",
+            "release_source": "https://api-docs.deepseek.com/news/news261214",
+            "access_source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "notes": "DeepSeek's open-weight model, announced December 14, 2026. MIT-licensed weights.",
+            "model": "DeepSeek-V4.1-Flash-1214"
+          },
+          "model_type": "open",
+          "performance": 0.8762,
+          "provisional": false,
+          "qualification_known": false,
+          "qualifying": false,
+          "reference": false,
+          "release_date": "2026-12-14",
+          "row_type": "evaluation",
+          "run_id": "flashcua-deepseek-v4.1-flash-1214-low",
+          "series": "DeepSeek-V4.1-Flash-1214 · FlashCUA",
+          "source_archive_url": "",
+          "source_archive_urls": [],
+          "steps_per_task": 45.28,
+          "time_per_task_sec": 18.22,
+          "tool_calls_per_task": null,
+          "turns_per_task": null,
+          "variant": "FlashCUA"
         }
       ]
     },
@@ -5018,7 +5061,7 @@
       ]
     }
   },
-  "included_rows": 114,
-  "model_metadata_verified_on": "2026-12-22",
+  "included_rows": 115,
+  "model_metadata_verified_on": "2026-12-23",
   "inventory_utc": "2026-11-02T16:00:00+00:00"
 }
