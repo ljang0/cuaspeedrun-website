@@ -176,6 +176,12 @@
       "name": "Alibaba",
       "slug": "alibaba",
       "logo": "qwen.svg"
+    },
+    {
+      "prefix": "DeepSeek",
+      "name": "DeepSeek",
+      "slug": "deepseek",
+      "logo": "deepseek.svg"
     }
   ]
 }
